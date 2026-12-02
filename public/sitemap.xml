@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>http://localhost:1313/front-matter/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/front-matter/cover-letter/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/1-intro/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/front-matter/acknowledgements/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/2-needs/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/front-matter/executive-summary/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/3-supply/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/4-priorities/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/5-implementation/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/about/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/categories/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/tags/index.html</loc>
+  </url>
+</urlset>

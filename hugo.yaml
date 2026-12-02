@@ -1,0 +1,20 @@
+baseURL: http://localhost:1313/
+locale: en-us
+title: Louisiana's 2020 SCORP Document
+theme: hugo-theme-relearn
+params:
+  logo:
+    src: /images/PlayOutdoors.png
+  themeVariant: scorp-branding
+  disableToc: false
+outputs:
+  home:
+  - html
+  - print
+  page:
+  - html
+  - print
+  section:
+  - html
+  - print
+  

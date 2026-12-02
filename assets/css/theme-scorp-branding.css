@@ -1,0 +1,9 @@
+@import "theme-relearn-light.css";
+
+:root {
+  --PRIMARY-color: rgba(255, 252, 222, 1); /* color of your brand */
+  --PRIMARY-HOVER-color: rgba(0, 82, 163, 1); /* color of your brand when hovered */
+  --MENU-SEARCH-BG-color: rgba( 255, 255, 255, 1); /* background color of search box */
+  --MENU-SEARCH-color: rgba( 1, 1, 1, 1 ); /* text and icon color of search box */
+  --MENU-SEARCH-BORDER-color: gba( 1, 1, 1, 1 ); /* border color of search box */
+}
