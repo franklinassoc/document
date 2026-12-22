@@ -1,0 +1,26 @@
+Styling images in the Relearn theme.
+
+https://mcshelby.github.io/hugo-theme-relearn/authoring/markdown/index.html#image-effects
+
+
+![live oak tree](pic1-live_oak.png?width=55vw&lightbox=false)
+
+The query arguments following the "?" set a maximum width of the image and deactivate the lightbox functionality allowing enlargement of the image.
+
+
+
+Multiple images in a row...
+
+![Louisiana State Parks logo](/images/logos/la-state-parks-logo.jpg?classes=inline)
+![CRT seal](/images/logos/crt-seal.png?classes=inline)
+![LWCF seal](/images/logos/lwcf-seal.jpg?classes=inline)
+![DDG logo](/images/logos/ddg-logo.png?classes=inline)
+![Franklin Associates logo](/images/logos/franklin-logo-vertical.jpg?classes=inline&width=15vw)
+
+They will line up across the page. Lightbox is active, meaning they can individually be clicked to enlarge. For multiple query arguments separate them with "&". 
+
+Clickable images to links.
+You must deactivate lightbox or it will interfere with the link.
+
+[![Alt text here](/path/to/images/homercat.png?lightbox=false)](https://click-link.com/#optional-anchor)
+

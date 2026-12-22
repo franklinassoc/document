@@ -28,7 +28,10 @@
     <loc>http://localhost:1313/5-implementation/index.html</loc>
   </url>
   <url>
-    <loc>http://localhost:1313/about/index.html</loc>
+    <loc>http://localhost:1313/front-matter/definitions/index.html</loc>
+  </url>
+  <url>
+    <loc>http://localhost:1313/appendices/index.html</loc>
   </url>
   <url>
     <loc>http://localhost:1313/index.html</loc>

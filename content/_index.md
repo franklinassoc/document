@@ -4,34 +4,28 @@ title: 2020 Statewide Comprehensive Outdoor Recreation Plan for Louisiana
 type: home
 ---
 
-![The Purple Pulpo](images/logo.svg?inlinecontent&purple&width=25vh)
+![Cover of SCORP 2020](./front-matter/f0-cover.jpg?width=55vw&lightbox=false)
 
-> **"When {{% badge style="primary" icon="anchor" %}}The Purple Pulpo{{% /badge %}} sets sail, even the fish hold their breath."**  
-> – Old fisherman’s tale
+## What is a SCORP?
 
-The year is 1623. An unusual ship, {{% badge style="primary" icon="anchor" %}}The Purple Pulpo{{% /badge %}}, emerges from the foggy sea, its sails dyed a brilliant purple that dazzles friend and foe alike. Cunning merchants whisper about a legendary octopus figurehead carved from driftwood—some say it dances under moonlight to ward off pesky sea ghosts (and suspicious tax collectors).
+A Statewide Comprehensive Outdoor Recreation Plan (SCORP) is a strategic, 5-year planning document that every U.S. state is required to create to evaluate public outdoor recreation resources, analyze resident needs, and guide the conservation and development of parks and open spaces. Having an active SCORP makes the state eligible to apply for grant funds through the National Park Service's Land and Water Conservation Fund program.
 
-## Myths and Rumors
+You are reading an accessible version of the document through this website. You may view the PDF verion instead on adobe.com at the link below. ![PDF logo](./images/PDF_file_icon_16px.png?lightbox=false&classes=left "PDF icon" )[Open the PDF file](https://acrobat.adobe.com/id/urn:aaid:sc:US:0dde6cd7-883a-4eb2-88e3-d9bd77030766)
 
-Though many debate its authenticity, rumor has it the captain once successfully traded a shipload of questionable sea cucumbers for a cargo of prized purple velvet. The hue of the velvet supposedly matched the exact shade of the boat—thus reinforcing its flamboyant reputation.
 
-### Possible Explanations
+## Why is a SCORP Important?
 
-1. A wizard was on board, casting color illusions for fun.
-2. The purple paint was accidentally created by mixing octopus ink into the ship’s pigment.
-3. Too much wine spilled on deck over _many_ voyages. (Captain’s favorite theory.)
+- **Unlocks Federal Funding:** A current SCORP is a strict legal requirement for a state (and its local governments or tribal entities) to remain eligible for matching grants from the federal Land and Water Conservation Fund (LWCF).
+- **Guides Grant Distribution:** It dictates how federal and state money is prioritized and distributed to local communities to acquire new parkland and build recreational infrastructure.
+- **Informs Local Planning:** Local park and recreation departments use the data, public input, and facility inventories inside the SCORP to justify their own grant applications and regional projects.
+- **Drives Equity and Inclusion:** Modern plans increasingly focus on ADA accessibility, bridging gaps in underserved neighborhoods, and building climate resilience.
 
-## Unlikely Allies
+## Tools to Use This Site
 
-It is said, one day a rival trading ship, the {{% badge color="hotpink" icon="fa-fw fab fa-gitkraken" %}}Lady Kraken{{% /badge %}}, tried to outdo {{% badge style="primary" icon="anchor" %}}The Purple Pulpo{{% /badge %}} by painting their masts hot pink. The clash at sea was more of a fashion show than a naval battle -- onlookers cheered for hours, forgetting they were late for dinner.
+The left sidebar contains the outline of chapters contained in this document. Some items - such as Front Matter - will expand when clicked to reveal subsections within. Full text search of the document is also available using the search box in the top, left corner.
 
-## Adventures
+The top tool bar offers additional tools. On content pages formatted with headings a Table of Contents icon appears and provides quick access to corresponding sections within that page. Also across the top is a "breadcrumbs" style display of the document structure. Click a highlighted portion to move up a level.
 
-Read about some of the unbelievable adventures of {{% badge style="primary" icon="anchor" %}}The Purple Pulpo{{% /badge %}} in the [Captain's Log](log). Notable adventures include:
+![site toolbar](./front-matter/top-tool-bar.jpg?width=55vw&lightbox=false)
 
-- [**Operation Squid Spaghetti**](log/first-day): A midnight run delivering spaghetti to stranded islanders, guided only by the glowing luminescence of algae (and embarrassed jellyfish who offered moral support).
-- **The Great Spice Heist**: Smuggled saffron and paprika past rival pirate ships. Legend claims the pirates were too busy sneezing to put up any fight.
-
-## A Final Toast
-
-Raise your mug of (purple) punch to {{% badge style="primary" icon="anchor" %}}The Purple Pulpo{{% /badge %}} -- where cargo, captain, and cephalopod might just change the hue of history. May your sails forever billow, your hull remain bold, and your cargo be as colorful as your legend!
+On the right side a print icon generates a printer-friendly version of that page which may then be sent to a printing device. Further right, left and right arrow icons advance through the document chapters.
