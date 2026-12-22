@@ -8,7 +8,7 @@ weight: 5
 
 After considering attitudes on outdoor recreation needs from both users and providers, this section integrates these necessities and identifies the focus toward future opportunities to direct resources and effort. This concentration is generalized so that it reaches a broad application yet meets the specific need of the local community being served.
 
-*“I guess I feel that I was following my instincts, and at the same time being guided by the best. I became totally intrigued with Louisiana - the people, the food. It is a part of my life. Everything that has happened for me since moving here has just been icing on the cake.” — Emeril Lagasse*
+> “I guess I feel that I was following my instincts, and at the same time being guided by the best. I became totally intrigued with Louisiana - the people, the food. It is a part of my life. Everything that has happened for me since moving here has just been icing on the cake.” — Emeril Lagasse
 
 ## Opportunities for Outdoor Fitness
 

@@ -10,7 +10,7 @@ weight: 2
 
 Signed into law on September 3, 1964, the Land and Water Conservation Fund Act (LWCF) established the mandate to preserve, develop, and assure that all citizens have access to outdoor recreation resources. The LWCF also requires each State to prepare a Statewide Comprehensive Outdoor Recreation Plan (SCORP) that evaluates the demand for and supply of outdoor recreation resources and facilities in the State. The SCORP offers policy recommendations and establishes state priorities to assist with the determination of project funding through the LWCF program.
 
->“I’m not going to lay down in words the lure of this place. Every great writer in the land, from Faulkner to Twain to Rice to Ford, has tried to do it and fallen short. It is impossible to capture the essence, tolerance, and spirit of Louisiana in words, and to try is to roll down a road of clichés, bouncing over beignets and beads and brass bands, and it just is what it is.” — Chris Rose
+> “I’m not going to lay down in words the lure of this place. Every great writer in the land, from Faulkner to Twain to Rice to Ford, has tried to do it and fallen short. It is impossible to capture the essence, tolerance, and spirit of Louisiana in words, and to try is to roll down a road of clichés, bouncing over beignets and beads and brass bands, and it just is what it is.” — Chris Rose
 
 Administered by the National Park Service (NPS) specific requirements are stipulated when preparing the SCORP:
 
@@ -185,7 +185,7 @@ The website, [PlayOutdoorsLA.com](https://playoutdoorsla.com), was established a
 
 ![website homepage of playoutdoorsla.com in 2020](pic18-playoutdoorsla-com-website1-home.jpg?lightbox=false)
 
-
+> [!note]
 > In 2026 the original PlayOutdoorsLA.com website is being fully replaced with a new site meeting ADA accessibility guidelines as required for federal and state government websites. Exhibits depicted within this 2020 SCORP may now have a different appearance and functionality.
 
 ### SURVEYS
